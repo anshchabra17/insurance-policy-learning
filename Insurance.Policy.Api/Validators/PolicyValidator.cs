@@ -6,5 +6,6 @@ namespace Insurance.Policy.Api.Validators
 {
     internal class PolicyValidator
     {
+        // validation class rules
     }
 }
